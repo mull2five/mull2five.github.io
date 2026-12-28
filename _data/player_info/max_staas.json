@@ -1,7 +1,11 @@
 {
   "general": {
     "name": "Max Staas",
+    "photo": "https://unityleague.gg/media/player_profile/cropped_iDSO8jJ.jpg",
+    "age": "29",
+    "bio": "- Been playing Mtg since 2013- Favourite decks: anything with basic mountains- Favourite card: Lava Spike- I'm a big football fan but my club st. Pauli is shit (so im used to losing ;))- I mainly use bluesky for social media which is: bulllettime.bsky.social- My wife is my biggest fan and she comes to all my events (she is amazing!!)",
     "country": "de",
+    "hometown": "Hamburg",
     "pronouns": "He/Him",
     "mtga_rank": {
       "constructed": "Diamond 3",
@@ -14,11 +18,14 @@
       "url": "https://unityleague.gg/player/10328/",
       "data": {
         "name": "Max Staas",
-        "photo": null,
+        "photo": "https://unityleague.gg/media/player_profile/cropped_iDSO8jJ.jpg",
         "country": "de",
+        "age": "29",
+        "hometown": "Hamburg",
+        "bio": "- Been playing Mtg since 2013- Favourite decks: anything with basic mountains- Favourite card: Lava Spike- I'm a big football fan but my club st. Pauli is shit (so im used to losing ;))- I mainly use bluesky for social media which is: bulllettime.bsky.social- My wife is my biggest fan and she comes to all my events (she is amazing!!)",
         "rank germany": "121",
-        "rank europe": "1101",
-        "rank global": "1977",
+        "rank europe": "1105",
+        "rank global": "1981",
         "rank points": "136",
         "record": "10-4-1",
         "win rate": "68.9%"
